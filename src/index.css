@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Quicksand", "Nunito", sans-serif;
+  --font-sans: "Nunito", system-ui, -apple-system, sans-serif;
+  --color-cream: #FDF8F3;
+  --color-beige: #F5EBE0;
+  --color-peach: #F3D5C0;
+  --color-peach-dark: #E4B596;
+  --color-sage: #C8D6C0;
+  --color-sage-dark: #6D8764;
+  --color-cocoa: #3E322B;
+  --color-cocoa-light: #6E5D53;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--color-cream);
+    color: var(--color-cocoa);
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+}
